@@ -1,10 +1,10 @@
 ## 安装
 * [Windows](https://github.com/hr3lxphr6j/bililive-go/wiki/Install-Windows)
 * [macOS](https://github.com/hr3lxphr6j/bililive-go/wiki/Install-macOS)
-* Linux
+* [Linux](https://github.com/hr3lxphr6j/bililive-go/wiki/Install-Linux)
 
 ## 使用说明
-* 入门
-* 更多参数 & 使用配置文件
-* 使用Http Rest API
-* docker
+* [入门](https://github.com/hr3lxphr6j/bililive-go/wiki/Quick-Guide)
+* [更多姿势](https://github.com/hr3lxphr6j/bililive-go/wiki/More-Tips)
+* [使用Http Rest API](https://github.com/hr3lxphr6j/bililive-go/wiki/API)
+* [docker](https://github.com/hr3lxphr6j/bililive-go/wiki/docker)
