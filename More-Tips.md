@@ -19,6 +19,10 @@ out_put_path: ./          # 输出文件路径
 live_rooms:               # 直播间url
     - https://www.panda.tv/10300
     - https://live.bilibili.com/1010
+video_split_strategies:   # 分隔策略
+    on_room_name_changed: false    # 是否在直播间名改变时分隔录像
+    max_duration: 1h               # 单个录像最大时长
+
 ```
 
 当然，上述配置文件的所有参数你也可以通过手工的方式来指定，CLI参数如下
@@ -39,4 +43,5 @@ live_rooms:               # 直播间url
                              TLS 证书路径
       --rpc-tls-key-file=RPC-TLS-KEY-FILE
                              TLS 私钥路径
+      --split-strategies    分隔策略
 ```
