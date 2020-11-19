@@ -51,12 +51,8 @@ video_split_strategies:   # 分隔策略
 ## 输出文件名模板
 
 默认的文件名模板如下
-> **模板：**   
-> <font color=#CD6155>{{ .Live.GetPlatformCNName }}</font>/<font color=#9B59B6>{{ .HostName | filenameFilter }}</font>/[<font color=#2980B9>{{ now | date "2006-01-02 15-04-05"}}</font>][<font color=#1ABC9C>{{ .HostName | filenameFilter }}</font>][<font color=#F1C40F>{{ .RoomName | filenameFilter }}</font>].flv
-> 
-> **渲染结果：**  
-> <font color=#CD6155>CC直播</font>/<font color=#9B59B6>Quin33</font>/[<font color=#2980B9>2020-11-18 19-02-40</font>][<font color=#1ABC9C>Quin33</font>][<font color=#F1C40F>【Quin】刺客信条：英灵殿</font>].flv
 
+![](./filename-tmpl.svg)
 
 bgo最终输出的文件名为`${out_put_path}/${out_put_tmpl}`。  
 `out_put_tmpl`基于[go template](https://golang.org/pkg/text/template/)实现，并添加[sprig](http://masterminds.github.io/sprig/)中的方法和如下的方法：
