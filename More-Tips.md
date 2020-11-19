@@ -68,7 +68,7 @@ bgo最终输出的文件名为`${out_put_path}/${out_put_tmpl}`。
 | unescapeHTMLEntity | 同[html.UnescapeHTMLEntity](https://golang.org/pkg/html/#UnescapeString)，处理html转义 |
 | filenameFilter | `replaceIllegalChar` + `unescapeHTMLEntity` |
 
-输出的对象为[`live.Info`](https://github.com/hr3lxphr6j/bililive-go/blob/master/src/live/info.go#L7)，可以通过如下指令拿到相应的信息
+输入的对象为[`live.Info`](https://github.com/hr3lxphr6j/bililive-go/blob/master/src/live/info.go#L7)，可以通过如下指令拿到相应的信息
 
 | 指令 | 说明 |
 | -- | -- |
