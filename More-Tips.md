@@ -64,7 +64,7 @@ bgo最终输出的文件名为`${out_put_path}/${out_put_tmpl}`。
 | 方法 | 说明 |
 | -- | -- |
 | decodeUnicode | 还原Unicode字符串，比如`\\u9ed1\\u6697\\u5251` -> `黑暗剑` |
-| replaceIllegalChar | 替换文件名中不支持的字符为`_`，包含：`/`, `\`, `:`, `*`, `?`, `"`, `<`, `>`, `|` |
+| replaceIllegalChar | 替换文件名中不支持的字符为`_`，包含：`/`, `\`, `:`, `*`, `?`, `"`, `<`, `>`, `\|` |
 | unescapeHTMLEntity | 同[html.UnescapeHTMLEntity](https://golang.org/pkg/html/#UnescapeString)，处理html转义 |
 | filenameFilter | `replaceIllegalChar` + `unescapeHTMLEntity` |
 
