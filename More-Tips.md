@@ -74,7 +74,7 @@ bgo最终输出的文件名为`${out_put_path}/${out_put_tmpl}`。
 | -- | -- |
 | `.HostName` | 主播名 |
 | `.RoomName` | 房间名 |
-| `.Status`, `.Listening`, `.Recoding` | 直播状态，bgo监控器状态，bgo录制器状态，永远为`True` ｜
+| `.Status`, `.Listening`, `.Recoding` | 直播状态，bgo监控器状态，bgo录制器状态，永远为`True` |
 | `.Live.GetLiveId` | 直播间ID（一串md5 string，由bgo根据直播间url计算所得）|
 | `.Live.GetRawUrl` | 直播间url |
 | `.Live.GetPlatformCNName` | 直播平台中文名 |
