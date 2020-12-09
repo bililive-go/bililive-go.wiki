@@ -7,7 +7,7 @@
 # config.yml
 rpc: 
   enable: false           # 是否开启API
-  port: 127.0.0.1:8080    # 监听地址
+  bind: 127.0.0.1:8080    # 监听地址
   token: ""               # token
   tls:                    # tls配置
     enable: false
