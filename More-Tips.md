@@ -8,11 +8,6 @@
 rpc: 
   enable: false           # 是否开启API
   bind: 127.0.0.1:8080    # 监听地址
-  token: ""               # token
-  tls:                    # tls配置
-    enable: false
-    cert_file: ""
-    key_file: ""
 debug: false              # debug模式
 interval: 15              # 直播间状态查询间隔时间（秒）
 out_put_path: ./          # 输出文件路径
@@ -23,7 +18,6 @@ live_rooms:               # 直播间url
 video_split_strategies:   # 分隔策略
     on_room_name_changed: false    # 是否在直播间名改变时分隔录像
     max_duration: 1h               # 单个录像最大时长
-
 ```
 
 当然，上述配置文件的所有参数你也可以通过手工的方式来指定，CLI参数如下
@@ -38,12 +32,6 @@ video_split_strategies:   # 分隔策略
   -c, --config=CONFIG        指定配置文件的路径
       --enable-rpc           开启 Http Rest API
       --rpc-addr=":8080"     Http Rest API 监听地址
-      --rpc-token=RPC-TOKEN  Http Rest API 访问验证token
-      --enable-rpc-tls       使用 TLS 保护Http Rest API
-      --rpc-tls-cert-file=RPC-TLS-CERT-FILE
-                             TLS 证书路径
-      --rpc-tls-key-file=RPC-TLS-KEY-FILE
-                             TLS 私钥路径
       --split-strategies    分隔策略
       --output-file-tmpl    输出文件模板
 ```
