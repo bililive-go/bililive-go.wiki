@@ -7,4 +7,4 @@
 * [入门](https://github.com/hr3lxphr6j/bililive-go/wiki/Quick-Guide)
 * [更多姿势](https://github.com/hr3lxphr6j/bililive-go/wiki/More-Tips)
 * [使用Http Rest API](https://github.com/hr3lxphr6j/bililive-go/wiki/API)
-* [docker](https://github.com/hr3lxphr6j/bililive-go/wiki/docker)
+* [docker & k8s](https://github.com/hr3lxphr6j/bililive-go/wiki/docker-%26-k8s)
