@@ -1,5 +1,5 @@
 ## Step 1: 获取ffmpeg
-从[FFmpeg Builds](https://linkify.me/3d1whsC)下载压缩包，将其中`bin/ffmpeg.exe`解压出来备用
+从[FFmpeg Builds](https://linkify.me/nQeB4XX)下载压缩包，将其中`bin/ffmpeg.exe`解压出来备用
 
 ## Step 2: 下载Bililive-go
 打开[Bililive-go Releases](https://github.com/hr3lxphr6j/bililive-go/releases/latest)
