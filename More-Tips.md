@@ -18,9 +18,12 @@ live_rooms:               # 直播间url
 video_split_strategies:   # 分隔策略
     on_room_name_changed: false    # 是否在直播间名改变时分隔录像
     max_duration: 1h               # 单个录像最大时长
+on_record_finished:       # 录制结束后的动作
+  convert_to_mp4: true             # 把录制好的视频转换一份到 mp4
+  delete_flv_after_convert: true   # 转换完成后删除原视频文件
 ```
 
-当然，上述配置文件的所有参数你也可以通过手工的方式来指定，CLI参数如下
+当然，上述配置文件的所有参数你也可以通过手工的方式来指定（更新：有部分新增选项还没有对应命令行参数），CLI参数如下
 
 ```
       --help                 显示帮助信息
