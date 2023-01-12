@@ -1,5 +1,5 @@
 Bililive-go是一个支持多种直播平台的直播录制工具，运行在 CLI 上   
-![image](https://github.com/hr3lxphr6j/bililive-go/raw/master/docs/screenshot.png)
+![image](https://raw.githubusercontent.com/hr3lxphr6j/bililive-go/master/docs/screenshot.webp)
 
 ## 支持平台
 <table>
