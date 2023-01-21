@@ -3,7 +3,7 @@
 
 ## Step 2: 下载Bililive-go
 打开[Bililive-go Releases](https://github.com/hr3lxphr6j/bililive-go/releases/latest)
-- 32位系统下载`bililive-go-windows-386.7z`，并解压
-- 64位系统下载`bililive-go-windows-amd64.7z`，并解压  
+- 32位系统下载`bililive-windows-386.zip`，并解压
+- 64位系统下载`bililive-windows-amd64.zip`，并解压  
 
-之后将`ffmpeg.exe`复制到和`bililive-go`同一目录下
+之后将`ffmpeg.exe`复制到和`bililive-go`同一目录下
