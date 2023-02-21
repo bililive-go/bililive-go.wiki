@@ -42,7 +42,9 @@ on_record_finished:       # 录制结束后的动作
 ## 输出文件名模板
 
 默认的文件名模板如下
-
+```
+{{ .Live.GetPlatformCNName }}/{{ .HostName | filenameFilter }}/[{{ now | date "2006-01-02 15-04-05"}}][{{ .HostName | filenameFilter }}][{{ .RoomName | filenameFilter }}].flv
+```
 ![](./filename-tmpl.svg)
 
 bgo最终输出的文件名为`${out_put_path}/${out_put_tmpl}`。  
