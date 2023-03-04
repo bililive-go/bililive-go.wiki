@@ -7,3 +7,12 @@
 - 64位系统下载`bililive-windows-amd64.zip`，并解压  
 
 之后将`ffmpeg.exe`复制到和`bililive-go`同一目录下
+
+## Step 3: 运行
+双击 bililive-windows-amd64.exe 执行将使用和 exe 文件在同一目录下的 `config.yml` 文件作为默认配置文件启动程序。
+
+也可以执行
+```
+./bililive-windows-amd64 -c ./config.yml
+```
+使用指定的配置文件来启动
